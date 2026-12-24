@@ -51,7 +51,18 @@ Live in [Raycast](https://www.raycast.com)? The bundled extension works on its o
 
 ## Install
 
-There's no prebuilt download yet, so you build it yourself. You need Xcode, but not an Apple Developer account.
+1. Download the zip from the [latest release](https://github.com/francisceril/macstats/releases/latest). It runs on Apple silicon and Intel Macs.
+2. Unzip it and drag **MacStats** into your Applications folder.
+3. Open it. macOS will block it the first time, because the app isn't notarized by Apple.
+4. Go to **System Settings → Privacy & Security**, scroll down and click **Open Anyway**. You only do this once per download.
+
+If you'd rather not bypass that warning, [build it yourself](#build-from-source).
+
+MacStats adds itself to your login items the first time it runs. To turn that off, go to **System Settings → General → Login Items**.
+
+### Build from source
+
+You need Xcode, but not an Apple Developer account.
 
 ```bash
 git clone https://github.com/francisceril/macstats.git
@@ -61,11 +72,9 @@ cp -R build/DerivedData/Build/Products/Release/MacStats.app /Applications/
 open /Applications/MacStats.app
 ```
 
-MacStats adds itself to your login items the first time it runs. To turn that off, go to **System Settings → General → Login Items**.
-
 ### Add the Raycast extension
 
-You need Raycast and Node.js. From the `macstats` folder:
+You need Raycast, Node.js and a [copy of this repository](#build-from-source). From the `macstats` folder:
 
 ```bash
 cd raycast
