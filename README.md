@@ -44,6 +44,12 @@ It's private too: the app makes no network requests, and your readings stay on y
 
 Live in [Raycast](https://www.raycast.com)? The bundled extension works on its own, without the menu bar app.
 
+<div align="center">
+  <img src="docs/raycast-widget.png" width="720" alt="The System Stats widget in Raycast, showing CPU, memory, free disk space and GPU with concentric rings">
+  <br><br>
+  <img src="raycast/metadata/macstats-1.png" width="720" alt="The System Stats command in Raycast, listing CPU, memory, network, disk, GPU and battery readings">
+</div>
+
 - **System Stats widget**: your numbers with concentric rings
 - **System History widget**: ten-minute charts of CPU, memory, GPU and network
 - **System Stats command**: a live list, with a copyable summary
